@@ -39,12 +39,24 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/92655d7a-4b92-4209-b872-09d9636f9e1e)
    * `docker run -itd nginx`
+     -i - interactive
+     -t - tty -
+     -d - detached
 ![image](https://github.com/user-attachments/assets/9fd1a0c8-1553-4fc9-9d34-bbe2fc43a597)
 
 
    * `docker ps`
+![image](https://github.com/user-attachments/assets/8aacf0a6-5ef5-46d1-afd1-406288b6947e)
+
    * `docker ps -a`
+![image](https://github.com/user-attachments/assets/23b18aea-8c7c-401f-8370-88a918b2631c)
 
 
    * `docker rm <container id>`
    * `docker rmi <image>`
+   * `docker stop <container id>`
+![image](https://github.com/user-attachments/assets/7a4a5e5a-6216-4112-a6d7-2194e5134e71)
+
+docker 
+
+
