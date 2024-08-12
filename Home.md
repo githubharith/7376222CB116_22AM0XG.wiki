@@ -24,3 +24,9 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * docker --help:
 ![image](https://github.com/user-attachments/assets/0fd2fc2e-cf32-4f26-bd0a-df3f7f8e5f47)
 
+   * docker login
+   * docker logout
+![image](https://github.com/user-attachments/assets/0b393c12-67ac-4bab-9f69-748275096dc7)
+
+   * docker search nginx
+   * docker build
