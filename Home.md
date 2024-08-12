@@ -1,5 +1,6 @@
 Welcome to the 7376222CB116_22AM0XG wiki!
-1. Created: 
+1. Created and Installed: 
+
   Github Repo: https://github.com/githubharith/7376222CB116_22AM0XG.git
   
    Docker Hub: 
