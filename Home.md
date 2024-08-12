@@ -40,7 +40,7 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 ![image](https://github.com/user-attachments/assets/92655d7a-4b92-4209-b872-09d9636f9e1e)
    * `docker run -itd nginx`
      -i - interactive
-     -t - tty -
+     -t - tty - teletypewriter
      -d - detached
 ![image](https://github.com/user-attachments/assets/9fd1a0c8-1553-4fc9-9d34-bbe2fc43a597)
 
@@ -53,14 +53,22 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 
 
    * `docker rm <container id>`
+![image](https://github.com/user-attachments/assets/f14d53d9-e94e-4d64-90ef-ef8365929396)
+
    * `docker rmi <image>`
+![image](https://github.com/user-attachments/assets/fbd40845-c5e0-47c9-871a-d9643962cc0f)
+
    * `docker stop <container id>`
 ![image](https://github.com/user-attachments/assets/7a4a5e5a-6216-4112-a6d7-2194e5134e71)
 
 docker restart
+![image](https://github.com/user-attachments/assets/9b4660a9-cee0-4549-93e5-d77dc6eafb6a)
+
 docker start
 docker start
 docker rm
 docker logs
+docker run -itd -p 80:80 nginx
+
 
 
