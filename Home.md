@@ -72,6 +72,12 @@ docker run -itd -p 80:80 nginx
 ![image](https://github.com/user-attachments/assets/21b966eb-4c43-4d01-8961-a6e177ef76e3)
 ![image](https://github.com/user-attachments/assets/3da4e0d1-e6ef-4bac-b91a-2787003a9dac)
 
+3. # Flask python output
+![image](https://github.com/user-attachments/assets/8897b3a6-240c-429e-afc2-5f6692d91cb4)
+
+flask python application output:
+
+
 
 
 
