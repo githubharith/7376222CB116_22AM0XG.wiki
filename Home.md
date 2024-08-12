@@ -39,6 +39,8 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/92655d7a-4b92-4209-b872-09d9636f9e1e)
    * `docker run -itd nginx`
+![image](https://github.com/user-attachments/assets/9fd1a0c8-1553-4fc9-9d34-bbe2fc43a597)
+
 
    * `docker ps`
    * `docker ps -a`
