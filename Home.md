@@ -61,7 +61,7 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * `docker stop <container id>`
 ![image](https://github.com/user-attachments/assets/7a4a5e5a-6216-4112-a6d7-2194e5134e71)
 
-docker restart
+docker restart <container id>
 ![image](https://github.com/user-attachments/assets/9b4660a9-cee0-4549-93e5-d77dc6eafb6a)
 
 docker start
@@ -69,6 +69,9 @@ docker start
 docker rm
 docker logs
 docker run -itd -p 80:80 nginx
+![image](https://github.com/user-attachments/assets/21b966eb-4c43-4d01-8961-a6e177ef76e3)
+![image](https://github.com/user-attachments/assets/3da4e0d1-e6ef-4bac-b91a-2787003a9dac)
+
 
 
 
