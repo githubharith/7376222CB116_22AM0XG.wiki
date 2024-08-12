@@ -57,6 +57,10 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * `docker stop <container id>`
 ![image](https://github.com/user-attachments/assets/7a4a5e5a-6216-4112-a6d7-2194e5134e71)
 
-docker 
+docker restart
+docker start
+docker start
+docker rm
+docker logs
 
 
