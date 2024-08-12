@@ -35,3 +35,6 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * `docker pull nginx`
 ![image](https://github.com/user-attachments/assets/3aa2a63d-53b3-4384-814f-d87f7375ec22)
 
+   * `docker images`
+![image](https://github.com/user-attachments/assets/92655d7a-4b92-4209-b872-09d9636f9e1e)
+
