@@ -1,5 +1,5 @@
 Welcome to the 7376222CB116_22AM0XG wiki!
-1. Created and Installed: 
+1. # Created and Installed: 
 
   Github Repo: https://github.com/githubharith/7376222CB116_22AM0XG.git
   
@@ -11,25 +11,25 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 
    LinkedIn Profile: https://www.linkedin.com/in/harith-a-p-436ab825b/
 
-2. Docker command:
-   * docker version:
+2. # Docker CLI commands:
+   * `docker version`:
 
 ![image](https://github.com/user-attachments/assets/b07d61ff-2482-4783-b42f-58f5e84988aa)
-   * docker info:
+   * `docker info`:
 
 ![image](https://github.com/user-attachments/assets/028dec5f-4582-4d74-8287-e7cc809fcd08)
-   * docker system info:
+   * `docker system info`:
 
 ![image](https://github.com/user-attachments/assets/1b0f1ad3-8f5b-477a-a3b3-6a40dbcdbe3a)
-   * docker --help:
+   * `docker --help`:
 ![image](https://github.com/user-attachments/assets/0fd2fc2e-cf32-4f26-bd0a-df3f7f8e5f47)
 
-   * docker login
-   * docker logout
+   * `docker login`
+   * `docker logout`
 
 ![image](https://github.com/user-attachments/assets/0b393c12-67ac-4bab-9f69-748275096dc7)
 
-   * docker search nginx
+   * `docker search nginx`
 ![image](https://github.com/user-attachments/assets/69f04f70-dc3a-43a8-8f46-277168bd392b)
 
    * docker build
