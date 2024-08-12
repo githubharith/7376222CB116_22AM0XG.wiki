@@ -9,3 +9,4 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    VS code and Python  installed:
 ![image](https://github.com/user-attachments/assets/dbc367f9-4e47-4d3d-80f4-d00518709e81)
 
+   LinkedIn Profile: https://www.linkedin.com/in/harith-a-p-436ab825b/
