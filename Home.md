@@ -21,3 +21,6 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * docker system info:
 
 ![image](https://github.com/user-attachments/assets/1b0f1ad3-8f5b-477a-a3b3-6a40dbcdbe3a)
+   * docker --help:
+![image](https://github.com/user-attachments/assets/0fd2fc2e-cf32-4f26-bd0a-df3f7f8e5f47)
+
