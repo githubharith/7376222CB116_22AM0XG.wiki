@@ -37,7 +37,9 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 
    * `docker images`
 ![image](https://github.com/user-attachments/assets/92655d7a-4b92-4209-b872-09d9636f9e1e)
-  docker ps
-docker ps -a
-docker rm <port>
-docker rmi <image>
+   * `docker ps`
+   * `docker ps -a`
+![image](https://github.com/user-attachments/assets/d8e49d93-813d-4612-b6f3-92f7b67c7582)
+
+   * `docker rm <container id>`
+   * `docker rmi <image>`
