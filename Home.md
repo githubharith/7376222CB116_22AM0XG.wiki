@@ -32,4 +32,6 @@ Welcome to the 7376222CB116_22AM0XG wiki!
    * `docker search nginx`
 ![image](https://github.com/user-attachments/assets/69f04f70-dc3a-43a8-8f46-277168bd392b)
 
-   * docker build
+   * `docker pull nginx`
+![image](https://github.com/user-attachments/assets/3aa2a63d-53b3-4384-814f-d87f7375ec22)
+
