@@ -14,3 +14,7 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 2. Docker command:
    * docker version:
 ![image](https://github.com/user-attachments/assets/b07d61ff-2482-4783-b42f-58f5e84988aa)
+   * docker info:
+![image](https://github.com/user-attachments/assets/028dec5f-4582-4d74-8287-e7cc809fcd08)
+   * docker system info:
+![image](https://github.com/user-attachments/assets/1b0f1ad3-8f5b-477a-a3b3-6a40dbcdbe3a)
