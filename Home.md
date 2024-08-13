@@ -64,10 +64,15 @@ Welcome to the 7376222CB116_22AM0XG wiki!
 docker restart <container id>
 ![image](https://github.com/user-attachments/assets/9b4660a9-cee0-4549-93e5-d77dc6eafb6a)
 
-docker start
-docker start
-docker rm
-docker logs
+`docker start`
+![image](https://github.com/user-attachments/assets/1313f53e-2afc-4e51-a77c-9e1098b1fba6)
+
+
+`docker logs`
+![image](https://github.com/user-attachments/assets/b281566e-5766-408c-90e3-4e1b62756792)
+
+
+
 docker run -itd -p 80:80 nginx
 ![image](https://github.com/user-attachments/assets/21b966eb-4c43-4d01-8961-a6e177ef76e3)
 ![image](https://github.com/user-attachments/assets/3da4e0d1-e6ef-4bac-b91a-2787003a9dac)
