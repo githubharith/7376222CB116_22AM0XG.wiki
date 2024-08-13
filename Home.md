@@ -80,16 +80,26 @@ docker run -itd -p 80:80 nginx
 
 
 
-
  # Flask python output
 ![image](https://github.com/user-attachments/assets/8897b3a6-240c-429e-afc2-5f6692d91cb4)
 
 
-flask python application output:
+# flask python application output:
+
 ![image](https://github.com/user-attachments/assets/bfa7a87f-1fa3-44c5-80ba-7101050741e3)
 ![image](https://github.com/user-attachments/assets/162a771b-c85b-4d67-a19c-f070d0af5317)
 
+4. # Conversion to Docker image:
 
+`docker build -t 22AM0XG .`
+![image](https://github.com/user-attachments/assets/923cd9d5-4dd5-4886-9b23-34ba1eb3a6d9)
+
+`docker run -itd -p 5000:5000 22am0xg`
+![image](https://github.com/user-attachments/assets/9f50064c-4d9d-4818-8f91-822711e80e6c)
+
+## Deploying image in local device
+![image](https://github.com/user-attachments/assets/4c3fca7c-23a7-4421-a124-56bdf68fd047)
+![image](https://github.com/user-attachments/assets/4f53aaaf-3076-48cf-a63a-051cfecd5125)
 
 
 
