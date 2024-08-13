@@ -21,3 +21,32 @@
 `docker system prune`:
 
 ![image](https://github.com/user-attachments/assets/be56c0b5-f2a3-4054-98b3-10cfe9069c28)
+## Docker Compose:
+`docker compose version`:
+![image](https://github.com/user-attachments/assets/2e556490-ab3f-4926-8b54-dacc1af497f9)
+
+`docker compose up`:
+![Screenshot 2024-08-13 153435](https://github.com/user-attachments/assets/9ed31a26-fa99-43a1-8d12-4c9b1a662c24)
+
+`docker compose up -d`:
+![Screenshot 2024-08-13 153447](https://github.com/user-attachments/assets/edfb064f-f25f-4fb9-ad1a-06b92272b1cd)
+
+`docker compose ps`:
+![Screenshot 2024-08-13 153500](https://github.com/user-attachments/assets/d253ecf0-9e28-415b-b61c-40d812dd2130)
+
+`docker compose restart`:
+![Screenshot 2024-08-13 153508](https://github.com/user-attachments/assets/5bd0f882-728e-48b1-a6cc-a349021b5c46)
+
+`docker compose down`:
+![Screenshot 2024-08-13 153518](https://github.com/user-attachments/assets/7c7df35c-eced-4551-ad3d-db621e5ce844)
+
+`docker compose logs`:
+![Screenshot 2024-08-13 153541](https://github.com/user-attachments/assets/51b33539-a193-4925-ba96-4f1c3a62c70e)
+
+`docker compose stop`:
+![Screenshot 2024-08-13 153529](https://github.com/user-attachments/assets/a37758c6-e5e5-4ed0-8413-339755e28e7c)
+
+
+
+
+
