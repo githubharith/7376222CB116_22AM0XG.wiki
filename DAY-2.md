@@ -22,7 +22,12 @@
 
 ![image](https://github.com/user-attachments/assets/be56c0b5-f2a3-4054-98b3-10cfe9069c28)
 ## Docker Compose:
+### yml file:
+![image](https://github.com/user-attachments/assets/8eea8c96-3279-4816-b8f0-4a7d08e62cea)
+
+
 `docker compose version`:
+
 ![image](https://github.com/user-attachments/assets/2e556490-ab3f-4926-8b54-dacc1af497f9)
 
 `docker compose up`:
@@ -45,6 +50,15 @@
 
 `docker compose stop`:
 ![Screenshot 2024-08-13 153529](https://github.com/user-attachments/assets/a37758c6-e5e5-4ed0-8413-339755e28e7c)
+
+3. ## Docker ML file:
+app.py:
+![image](https://github.com/user-attachments/assets/11def9c0-a736-467e-a629-ed8231932c27)
+
+Output:
+![image](https://github.com/user-attachments/assets/b9dc2ab7-ee43-47cc-82af-6e4b5043f464)
+
+
 
 
 
