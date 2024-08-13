@@ -106,6 +106,8 @@ docker restart <container id>
 ![image](https://github.com/user-attachments/assets/4c3fca7c-23a7-4421-a124-56bdf68fd047)
 ![image](https://github.com/user-attachments/assets/4f53aaaf-3076-48cf-a63a-051cfecd5125)
 
+5. # Docker Pull:
+
 
 
 
