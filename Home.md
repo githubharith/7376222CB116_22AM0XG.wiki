@@ -107,7 +107,13 @@ docker restart <container id>
 ![image](https://github.com/user-attachments/assets/4f53aaaf-3076-48cf-a63a-051cfecd5125)
 
 5. # Docker Pull:
+Pulled HARISH KS - 7376222CB115 and executed:
 
+![image](https://github.com/user-attachments/assets/5a171d35-a90c-4dbb-8a16-66c518ce2d61)
+
+![image](https://github.com/user-attachments/assets/43b3ae3a-9c5f-4eec-915d-3554fdba8622)
+
+![image](https://github.com/user-attachments/assets/f6566d64-9044-4333-989f-9d2d1152ab57)
 
 
 
