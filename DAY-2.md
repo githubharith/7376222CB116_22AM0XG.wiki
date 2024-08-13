@@ -19,4 +19,5 @@
 ![image](https://github.com/user-attachments/assets/c518efc4-4ec5-4c57-be3e-c217d8ea0825)
 
 `docker system prune`:
+
 ![image](https://github.com/user-attachments/assets/be56c0b5-f2a3-4054-98b3-10cfe9069c28)
