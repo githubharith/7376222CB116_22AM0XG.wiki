@@ -59,12 +59,15 @@ Output:
 ![image](https://github.com/user-attachments/assets/b9dc2ab7-ee43-47cc-82af-6e4b5043f464)
 
 Dockerfile:
+
 ![image](https://github.com/user-attachments/assets/72b7b385-847b-4f69-9a48-7d26d85909e6)
 
 Pushing into docker:
+
 ![image](https://github.com/user-attachments/assets/d62ad72f-97b6-447e-873e-3eb180ded395)
 
 Running the docker img:
+
 ![image](https://github.com/user-attachments/assets/dc07bd5a-c32c-488c-bb98-9c3994fc3145)
 
 
